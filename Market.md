@@ -16,3 +16,4 @@ http://media.unwto.org/en/press-release/2012-09-25/unwto-and-wyse-travel-confede
 7. http://www.tradingeconomics.com/thailand/tourist-arrivals
 8. https://www.weforum.org/reports/travel-and-tourism-competitiveness-report-2015
 9. https://www.weforum.org/press/2014/05/four-game-changers-that-will-revolutionze-travel-and-transport-by-2025
+10. https://www.weforum.org/communities/industry-partner-at
