@@ -36,6 +36,9 @@
 * http://expedia.com
 * http://booking.com
 * http://agoda.com
+* http://www.hostelworld.com/
+* http://hostels.com
+* http://hotels.com
 * https://www.hipmunk.com/
 * http://www.kayak.com/
 * https://www.google.co.in/flights/
@@ -110,9 +113,13 @@ VNmese
 * http://hospitality.vn/
 * http://www.zotadi.com/
 * http://toidi.net/
+* http://baynhe.vn
 * http://zonitrip.com/
 * http://www.travelfish.org/country/thailand
 * http://www.independenttraveler.com/destinations/asia/vietnam
+* http://mytour.vn
+* http://alotrip.vn
+* http://vemaybay.vn
 
 ## Others
 * http://wanderlust.com/
