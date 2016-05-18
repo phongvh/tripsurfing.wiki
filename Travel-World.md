@@ -36,15 +36,51 @@
 * http://www.travelplus.ca/travel-agencies/1/travelplus-45733
 * http://www.travelogyvietnam.com/
 * http://wanderlusttips.com/
+* http://www.thetravelzine.com/
 
 ## Travel Communities
-* https://www.facebook.com/Backpacking/
 * http://southeastasiabackpacker.com/
 * https://www.facebook.com/groups/pantsgatewillneverdie/?fref=nf
+* https://www.facebook.com/groups/backpackingclan/?ref=groups
+* https://www.facebook.com/groups/1495975787319078/?ref=groups
+* https://www.facebook.com/backapckinginmyanmar/?fref=ts
+* https://www.facebook.com/backpackingasia/?fref=ts
+* https://www.facebook.com/groups/689293977880835/
+* https://www.facebook.com/groups/899836950075914/
+* https://www.facebook.com/groups/vietnambackpackertips/
+* https://www.facebook.com/vietnambackpackerhostels/?fref=ts
+* https://www.facebook.com/groups/AustraliaBackpackers2015/?ref=groups
+* https://www.facebook.com/groups/BackpackingSouthEastAsiaGroup/?ref=groups
+* https://www.facebook.com/groups/SEA2014/?ref=groups
+* https://www.facebook.com/groups/SouthEastAsiaBackpacking/?ref=groups
+* https://www.facebook.com/groups/ThailandCambodiaLaosVietnamBackpacker/?ref=groups
+* https://www.facebook.com/groups/pantsgatewillneverdie/?ref=groups
+* https://www.facebook.com/groups/hanoinomad/?ref=groups
+* https://www.facebook.com/groups/110452519294738/?ref=groups
+* https://www.facebook.com/groups/BackpackingNorthEastAsia/?ref=groups
+* https://www.facebook.com/groups/thailnadbcakpackergroup/?ref=groups
+
+VNmese
+* https://www.facebook.com/groups/phuotdulichbuibonphuong/?ref=groups
+* https://www.facebook.com/groups/www.phuot.vn/?ref=groups
+* https://www.facebook.com/groups/phuotdulichbuibonphuong/
+* https://www.facebook.com/groups/151818184941918/
+* https://www.facebook.com/groups/phuots/
+* https://www.facebook.com/groups/csvinhphuc/?ref=groups
+* https://www.facebook.com/groups/cs.travelmate/?ref=groups
 
 ## Travel Blogs
+* http://www.theexpeditioner.com/the-top-50-travel-blogs/
+* http://www.lifehack.org/articles/lifestyle/15-travel-blogs-every-travel-lover-needs-know.html
+* http://fathomaway.com/slideshow/fathom-2016-best-travel-blogs-and-websites/
 * http://katmeifucan.blogspot.com/2016/02/an-afternoon-at-hanoi.html
 * http://aroamertherapy.com/
+* http://nanjingnian.com/category/travel/
+* https://phamhoangmien.wordpress.com/
+* https://maydaydreaming.wordpress.com/2015/12/11/8-cach-san-tay-ma-khong-phai-ra-bo-ho/
+* https://www.travelblog.org/Bloggers/The-Travel-Camel/
+* https://www.facebook.com/MihaelaNorocPhoto/?fref=nf
+* http://thatbackpacker.com/category/destinations/asia/vietnam/
 
 ## Vietnam
 * http://ivivu.com
@@ -53,11 +89,18 @@
 * http://tripi.vn
 * http://www.tugo.com.vn/
 * http://hospitality.vn/
+* http://www.travelfish.org/country/thailand
+* http://www.zotadi.com/
+* http://toidi.net/
+* http://zonitrip.com/
+* http://wedesignthemes.com/themes/trendy-travel/
+* http://www.independenttraveler.com/destinations/asia/vietnam
 
 ## Others
 * http://wanderlust.com/
 
 ## FB Pages
+* https://www.facebook.com/Backpacking/
 * https://www.facebook.com/CondeNastTraveler/
 * https://www.facebook.com/TripandTravelBlog/
 * https://www.facebook.com/travelandleisure/
@@ -83,10 +126,8 @@
 * https://www.facebook.com/youarebackpackers/
 * https://www.facebook.com/BackpackingPhilippines/
 * https://www.facebook.com/backapckinginmyanmar/
-* https://www.facebook.com/Backpacking/
 * https://www.facebook.com/backpackThailand/
 * https://www.facebook.com/backpackersworld/
-* https://www.facebook.com/pages/Backpacking/113230685357580
 * https://www.facebook.com/hellotravelcandy/
 * https://www.facebook.com/travellingweasels/
 * https://www.facebook.com/Mindful-Wanderlust-204341659617620/
