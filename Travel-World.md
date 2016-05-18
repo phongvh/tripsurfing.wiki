@@ -93,12 +93,14 @@
 * https://www.facebook.com/backpackingtravelpages/
 * https://www.facebook.com/backpackertravel/
 
+Magazines
 * https://www.facebook.com/WorldSpaandTravelMagazine/
 * https://www.facebook.com/budgettravelmagazine/
 * https://www.facebook.com/WorldOfWanderlust/
 * https://www.facebook.com/BBCTravel/
 * https://www.facebook.com/backpackermag/
 
+Blogs
 * https://www.facebook.com/ohmmyjourney/
 * https://www.facebook.com/twomonkeystravel/
 * https://www.facebook.com/onestep4ward/
