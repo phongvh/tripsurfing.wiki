@@ -59,6 +59,7 @@
 * http://www.travelogyvietnam.com/
 * http://wanderlusttips.com/
 * http://www.thetravelzine.com/
+* http://www.cntraveler.com/
 
 ## Travel Communities
 * http://southeastasiabackpacker.com/
@@ -129,7 +130,6 @@ VNmese
 * https://www.facebook.com/CondeNastTraveler/
 * https://www.facebook.com/TripandTravelBlog/
 * https://www.facebook.com/travelandleisure/
-* https://www.facebook.com/CondeNastTraveler/
 * https://www.facebook.com/islandsmag/
 * https://www.facebook.com/topasecolodge/
 * https://www.facebook.com/weluvtotravel/
