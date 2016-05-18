@@ -4,8 +4,6 @@
 * ​http://tripomatic.com 
 * ​http://utrip.com 
 * ​http://fiuzu.com => ​http://justgola.com 
-* http://ivivu.com
-* http://triip.me
 * http://lonelyplanet.com
 * ​http://tripadvisor.com
 * ​http://travefy.com
@@ -24,7 +22,7 @@
 * https://www.ixigo.com/
 
 ## News & Magazines
-* http://www.amadeus.com/web/amadeus/vn_VN-VN/Amadeus-Home/1259105605991-Page-AMAD_HomePpal
+* http://www.amadeus.com/
 * https://www.tnooz.com/
 * https://skift.com/skiftx/skiftstats/
 * http://www.tripzilla.com/
@@ -35,6 +33,17 @@
 
 ## Travel Communities
 * https://www.facebook.com/Backpacking/
+* 
 
 ## Travel Blogs
 * http://katmeifucan.blogspot.com/2016/02/an-afternoon-at-hanoi.html
+* http://wanderlusttips.com/
+
+## Vietnam
+* http://ivivu.com
+* http://triip.me
+* http://trippy.vn
+* http://tripi.vn
+
+## Others
+* http://wanderlust.com/
