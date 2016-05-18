@@ -1,0 +1,1 @@
+* http://kirjonen.me/why-tinder-works/ - https://www.gotinder.com/
