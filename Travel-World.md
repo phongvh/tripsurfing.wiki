@@ -6,8 +6,9 @@
 * ​http://fiuzu.com => ​http://justgola.com 
 * http://ivivu.com
 * http://triip.me
-* ​http://travefy.com
+* http://lonelyplanet.com
 * ​http://tripadvisor.com
+* ​http://travefy.com
 * http://minitime.com
 * ​http://makemytrip.com 
 * http://intrepidtravel.com 
@@ -26,9 +27,14 @@
 * http://www.amadeus.com/web/amadeus/vn_VN-VN/Amadeus-Home/1259105605991-Page-AMAD_HomePpal
 * https://www.tnooz.com/
 * https://skift.com/skiftx/skiftstats/
-
+* http://www.tripzilla.com/
+* http://travelplus.co.uk/
+* https://www.travelplus.com/
+* http://www.travelplus.ca/travel-agencies/1/travelplus-45733
+* http://www.travelogyvietnam.com/
 
 ## Travel Communities
-
+* https://www.facebook.com/Backpacking/
 
 ## Travel Blogs
+* http://katmeifucan.blogspot.com/2016/02/an-afternoon-at-hanoi.html
