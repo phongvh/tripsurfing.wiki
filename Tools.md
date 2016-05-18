@@ -26,3 +26,5 @@
 * https://www.hotjar.com/tour
 * https://developers.intercom.io/
 * https://api.zopim.com/files/meshim/widget/controllers/LiveChatAPI-js.html
+
+* http://disqus.com
