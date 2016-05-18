@@ -15,16 +15,35 @@
 * http://gogobot.com 
 * http://mygola.com
 * http://travel.tripcase.com/
+* Tripcipe
+* Pebblar
+* Tripoto
+* Bonjournal
+* Dopplr
+* Globetrooper
+* Getatravelagent
+* Yahoo travel
+* Lyft
+* Yelp
+* Peek
+* Triptease
+* http://trover.com
+* Google Trips
 
 ## Flights & Booking
-* http://www.kayak.com/
+* http://airbnb.com
+* http://couchsurfing.com
 * http://expedia.com
 * http://booking.com
 * http://agoda.com
 * https://www.hipmunk.com/
+* http://www.kayak.com/
+* https://www.google.co.in/flights/
 * https://www.ixigo.com/
 * http://www.lastminute.com/
 * http://www.routehappy.com/
+* https://www.hotwire.com/
+* https://www.priceline.com/home/
 
 ## News & Magazines
 * http://www.amadeus.com/
