@@ -89,11 +89,10 @@ VNmese
 * http://tripi.vn
 * http://www.tugo.com.vn/
 * http://hospitality.vn/
-* http://www.travelfish.org/country/thailand
 * http://www.zotadi.com/
 * http://toidi.net/
 * http://zonitrip.com/
-* http://wedesignthemes.com/themes/trendy-travel/
+* http://www.travelfish.org/country/thailand
 * http://www.independenttraveler.com/destinations/asia/vietnam
 
 ## Others
