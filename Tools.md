@@ -24,7 +24,6 @@
 * http://buffer.com
 
 ## UI & UX
-* http://wedesignthemes.com/themes/trendy-travel/
 * http://invision.com
 * http://uxpin.com
 
