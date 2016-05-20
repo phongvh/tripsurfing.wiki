@@ -11,3 +11,4 @@
 11. http://demo.yoarts.com/start/
 12. http://demo.themeroyal.info/vante5/
 13. http://bootstrapbay.com/theme/marinka-responsive-cv-templates-BD616AA?ref=designmag
+14. http://wedesignthemes.com/themes/trendy-travel/
