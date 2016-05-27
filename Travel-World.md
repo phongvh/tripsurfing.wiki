@@ -34,6 +34,7 @@
 * http://airbnb.com
 * http://couchsurfing.com
 * http://expedia.com
+* https://www.travelocity.com/
 * http://booking.com
 * http://agoda.com
 * http://www.hostelworld.com/
