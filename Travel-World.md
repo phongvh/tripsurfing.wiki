@@ -181,6 +181,10 @@ VNmese
 
 ## Others
 * http://wanderlust.com/
+* http://smartertravel.com
+* https://www.virtualtourist.com/
+* http://www.everytrail.com/
+* http://www.travelpod.com/dashboard
 
 ## FB Pages
 * https://www.facebook.com/Backpacking/
