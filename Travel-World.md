@@ -29,6 +29,8 @@
 * Triptease
 * http://trover.com
 * Google Trips
+* https://trips.furkot.com/ui
+* http://www.travelmath.com/
 
 ## Flights & Booking
 * http://airbnb.com
